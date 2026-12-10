@@ -73,18 +73,23 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb64881d-4417-4566-a4d9-1b5539b36389" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/ab213ec7-cf3d-455d-9894-30ef6de81ac6" />
 
 
   **MODEL GRAPH:**
 
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/0436fa8e-a2ee-4b47-bdc5-21fcb5d21f38" />
 
   **TABULATION:**
- 
+ <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/7303bc96-0f50-452f-ac8d-ce4382f31a0a" />
+
 
 **MODEL CALCULATION:**
+
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
